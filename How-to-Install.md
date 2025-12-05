@@ -7,3 +7,4 @@ You will download the source folder and npm i install all dependencies.
      * Connected to pog database
      * Created new user [OR] User 'displayname' already exists with uid #
 5. By then, you should be taken to the main screen.
+6. To save your progress, click the floppy disk in the top right corner. This will insert you into the database.
