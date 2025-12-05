@@ -6,4 +6,4 @@ You will download the source folder and npm i install all dependencies.
 4. Once you log in, the command line should display:
      * Connected to pog database
      * Created new user [OR] User 'displayname' already exists with uid #
-5. By then, you should be taken to the main screen
+5. By then, you should be taken to the main screen.
