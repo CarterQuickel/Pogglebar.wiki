@@ -1,0 +1,9 @@
+You will download the source folder and npm i install all dependencies. 
+1. Change the THIS_URL tag to your own ip_address (CTRL+F).
+2. Node app from the command line. The following should be displayed:
+     > Authenticating...
+3. Ensure the website is being hosted on your ipv4, then test it. You will have to log in using Formbar.
+4. Once you log in, the command line should display:
+     > Connected to pog database
+     > Created new user [OR] User 'displayname' already exists with uid #
+5. By then, you should be taken to the main screen
